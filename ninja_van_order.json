@@ -1,0 +1,59 @@
+{
+  "tracking_number": "ASTOR1435858225022689280",
+  "service_type": "Parcel",
+  "service_level": "STANDARD",
+  "reference": {
+    "merchant_order_number": "ON12417-FO124176112512548"
+  },
+  "from": {
+    "name": "Spaceship FC",
+    "phone_number": "+6597817892",
+    "address": {
+      "address1": "43 Keppel Road, #04-02",
+      "address2": "",
+      "country": "SG"
+    }
+  },
+  "to": {
+    "name": "LOW HANN KIAT",
+    "phone_number": "+6591252111",
+    "address": {
+      "address1": "233 UPPER PAYA LEBAR ROAD, BOTANIQUE AT BARTLEY, 07-35",
+      "address2": "",
+      "country": "SG"
+    },
+    "sort_code": "J04-J"
+  },
+  "parcel_job": {
+    "is_pickup_required": true,
+    "pickup_service_type": "Scheduled",
+    "pickup_service_level": "Standard",
+    "pickup_date": "2025-11-07",
+    "pickup_timeslot": {
+      "start_time": "09:00",
+      "end_time": "22:00",
+      "timezone": "Asia/Singapore"
+    },
+    "pickup_approximate_volume": "Less than 3 Parcels",
+    "pickup_instructions": "Contact Peter [9781 7892 / 9117 8343] - 15 mins before arrival",
+    "delivery_start_date": "2025-11-08",
+    "delivery_timeslot": {
+      "start_time": "09:00",
+      "end_time": "22:00",
+      "timezone": "Asia/Singapore"
+    },
+    "allow_weekend_delivery": true,
+    "dimensions": {
+      "weight": 0.5,
+      "length": 10,
+      "width": 10,
+      "height": 20
+    },
+    "items": [
+      {
+        "item_description": "ZFO1241761125125427O",
+        "quantity": 1
+      }
+    ]
+  }
+}
